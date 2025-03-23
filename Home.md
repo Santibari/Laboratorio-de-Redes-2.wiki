@@ -14,6 +14,63 @@ Desarrollar y configurar una red SOHO funcional con servicios IPv4, incluyendo D
 
 ## Procedimiento
 
+# Esquema de Direccionamiento IPv4
+
+## 1. Análisis de la Red
+
+En base a los requerimientos de las VLANs, se distribuyen las direcciones IP como sigue:
+
+- **VLAN 30** y **VLAN 50** requieren 1022 clientes cada una.
+- **VLAN 99** y **VLAN 65** requieren 254 clientes cada una.
+
+### 2. Determinar el Número de Subredes
+
+Para satisfacer los requerimientos de las VLANs, se deben calcular los bits necesarios para las direcciones de host:
+
+- **VLAN 30 y VLAN 50**: Requieren al menos 1024 direcciones, lo que implica una subred con máscara de 255.255.254.0 (/23).
+- **VLAN 99 y VLAN 65**: Requieren al menos 256 direcciones, lo que implica una subred con máscara de 255.255.255.0 (/24).
+
+### 3. Subneteo
+
+Partimos de la red `192.168.0.0/16` y dividimos las subredes de acuerdo con las necesidades de cada VLAN:
+
+| **VLAN** | **Dirección de Red** | **Máscara de Subred** | **Dirección de Broadcast** | **Rango de Hosts**          |
+|----------|----------------------|-----------------------|----------------------------|----------------------------|
+| VLAN 30  | 192.168.0.0          | 255.255.254.0 (/23)   | 192.168.1.255             | 192.168.0.1 a 192.168.1.254|
+| VLAN 50  | 192.168.2.0          | 255.255.254.0 (/23)   | 192.168.3.255             | 192.168.2.1 a 192.168.3.254|
+| VLAN 99  | 192.168.4.0          | 255.255.255.0 (/24)   | 192.168.4.255             | 192.168.4.1 a 192.168.4.254|
+| VLAN 65  | 192.168.5.0          | 255.255.255.0 (/24)   | 192.168.5.255             | 192.168.5.1 a 192.168.5.254|
+
+### 4. Asignación de Direcciones IP a Componentes
+
+La siguiente tabla muestra la asignación de direcciones IP para cada dispositivo según la VLAN correspondiente:
+
+| **Dispositivo**          | **VLAN** | **Dirección IP**     | **Máscara de Subred** | **Puerta de Enlace** |
+|--------------------------|----------|----------------------|-----------------------|----------------------|
+| Router (ISP_NET)         | -        | 192.168.0.1          | 255.255.254.0         | -                    |
+| Router (SOHO)            | -        | 192.168.2.1          | 255.255.254.0         | -                    |
+| Switch (SW1)             | -        | 192.168.4.1          | 255.255.255.0         | 192.168.4.254        |
+| Server DHCP              | 99       | 192.168.4.2          | 255.255.255.0         | 192.168.4.254        |
+| Server Web               | 65       | 192.168.5.2          | 255.255.255.0         | 192.168.5.254        |
+| Switch (SW_DMZ)          | 65       | 192.168.5.3          | 255.255.255.0         | 192.168.5.254        |
+| PC1                       | 30       | 192.168.0.10         | 255.255.254.0         | 192.168.0.1          |
+| PC2                       | 30       | 192.168.0.11         | 255.255.254.0         | 192.168.0.1          |
+| Smartphone               | 50       | 192.168.2.10         | 255.255.254.0         | 192.168.2.1          |
+| Printer1                 | 99       | 192.168.4.10         | 255.255.255.0         | 192.168.4.254        |
+
+### 5. Configuración de VLANs y Puertos
+
+La asignación de puertos en los switches según las VLANs es la siguiente:
+
+- **VLAN 30**: Puertos 1-10 en el Switch SW1.
+- **VLAN 50**: Puertos 11-20 en el Switch SW1.
+- **VLAN 99**: Puertos 21-30 en el Switch SW_DMZ.
+- **VLAN 65**: Puertos 31-40 en el Switch SW_DMZ.
+
+### 6. Configuración de Enlaces de Red
+
+Los enlaces entre dispositivos deben configurarse de acuerdo con las direcciones IP asignadas y las VLANs a las que pertenecen. Asegúrate de configurar adecuadamente las interfaces de red en routers y switches para que las VLANs puedan comunicarse correctamente.
+
 
 ## Contenido de la Wiki
 - [**Configuración de la Red**](./Configuracion)
