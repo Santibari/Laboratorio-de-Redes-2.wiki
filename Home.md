@@ -12,6 +12,9 @@ En este laboratorio, se trabajan los conceptos de VLANs, direccionamiento IPv4, 
 ## Objetivo
 Desarrollar y configurar una red SOHO funcional con servicios IPv4, incluyendo DHCP, DNS, NAT, enrutamiento EIGRP/OSPF y servicios HTTP, utilizando Cisco Packet Tracer.
 
+## Procedimiento
+
+
 ## Contenido de la Wiki
 - [**Configuración de la Red**](./Configuracion)
 - [**Tipos y Topologías de Red**](./Tipos_Topologias)
