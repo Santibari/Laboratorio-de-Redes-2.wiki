@@ -43,7 +43,7 @@ Partimos de la red `192.168.0.0/16` y dividimos las subredes de acuerdo con las 
 
 ### 4. Asignación de Direcciones IP a Componentes
 
-La siguiente tabla muestra la asignación de direcciones IP para cada dispositivo según la VLAN correspondiente:
+La siguiente tabla muestra la asignación de direcciones IP que le dimos con base a al grupo (somos el grupo 3),  para cada dispositivo según la VLAN correspondiente:
 
 | **Dispositivo**          | **VLAN** | **Dirección IP**     | **Máscara de Subred** | **Puerta de Enlace** |
 |--------------------------|----------|----------------------|-----------------------|----------------------|
