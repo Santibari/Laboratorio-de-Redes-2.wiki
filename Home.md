@@ -13,9 +13,9 @@ En este laboratorio, se trabajan los conceptos de VLANs, direccionamiento IPv4, 
 Desarrollar y configurar una red SOHO funcional con servicios IPv4, incluyendo DHCP, DNS, NAT, enrutamiento EIGRP/OSPF y servicios HTTP, utilizando Cisco Packet Tracer.
 
 ## Contenido de la Wiki
-- [**Configuración de la Red**](./Configuracion): Explicación detallada sobre cómo se configuraron los equipos y servicios en la topología de red.
-- [**Tipos y Topologías de Red**](./Tipos_Topologias): Descripción de las topologías utilizadas y su relación con el diseño de la red.
-- [**Arquitecturas y Servicios**](./Arquitecturas_Servicios): Explicación de las arquitecturas de red y los servicios como DHCP, DNS, NAT y HTTP configurados en el laboratorio.
-- [**Protocolos y Modelos**](./Protocolos_Modelos): Detalles sobre los protocolos de enrutamiento EIGRP y OSPF y su implementación en la red.
-- [**Pruebas y Resultados**](./Pruebas_Resultados): Resumen de las pruebas realizadas para validar la conectividad y los servicios, junto con los resultados obtenidos.
-- [**Referencias**](./Referencias): Fuentes y materiales de apoyo utilizados para el desarrollo del laboratorio.
+- [**Configuración de la Red**]
+- [**Tipos y Topologías de Red**]
+- [**Arquitecturas y Servicios**]
+- [**Protocolos y Modelos**]
+- [**Pruebas y Resultados**]
+- [**Referencias**]
