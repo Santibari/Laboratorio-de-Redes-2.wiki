@@ -69,7 +69,7 @@ La asignación de puertos en los switches según las VLANs es la siguiente:
 
 ### 6. Configuración de Enlaces de Red
 
-Los enlaces entre dispositivos deben configurarse de acuerdo con las direcciones IP asignadas y las VLANs a las que pertenecen. Asegúrate de configurar adecuadamente las interfaces de red en routers y switches para que las VLANs puedan comunicarse correctamente.
+Los enlaces entre dispositivos deben configurarse de acuerdo con las direcciones IP asignadas y las VLANs a las que pertenecen. En el Apartado de Configuracion de la Red expanderemos mas de este tema.
 
 
 ## Contenido de la Wiki
