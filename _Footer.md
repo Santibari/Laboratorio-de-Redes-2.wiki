@@ -1,8 +1,9 @@
 # 🌐 Lab#2 - Redes SOHO y Servicios IPv4
 
 **Integrantes:**
-- [Tu nombre aquí]
-- [Nombre de los compañeros del equipo]
+Santiago Bazzani 
+Gabriela Zambrano
+Cristian Castañeda
 
 Esta wiki documenta cómo se desarrolló la solución para el Laboratorio No. 2 de Redes y Servicios IPv4, donde se construye y configura una red SOHO (Small Office/Home Office) con los servicios y protocolos correspondientes. Se utiliza Cisco Packet Tracer para simular la topología de red y los servicios de enrutamiento, DHCP, DNS y NAT necesarios para una correcta interconexión.
 
