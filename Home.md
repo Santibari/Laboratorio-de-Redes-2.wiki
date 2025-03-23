@@ -14,9 +14,9 @@ Desarrollar y configurar una red SOHO funcional con servicios IPv4, incluyendo D
 
 ## Procedimiento
 
-# Esquema de Direccionamiento IPv4
+### Esquema de Direccionamiento IPv4
 
-## 1. Análisis de la Red
+### 1. Análisis de la Red
 
 En base a los requerimientos de las VLANs, se distribuyen las direcciones IP como sigue:
 
