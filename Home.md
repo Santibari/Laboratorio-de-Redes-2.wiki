@@ -25,10 +25,40 @@ En base a los requerimientos de las VLANs, se distribuyen las direcciones IP com
 
 ### 2. Determinar el Número de Subredes
 
-Para satisfacer los requerimientos de las VLANs, se deben calcular los bits necesarios para las direcciones de host:
+Para satisfacer las necesidades de las VLANs, utilizamos la fórmula de subredes para calcular el número de bits necesarios para cubrir los requerimientos de los clientes. A continuación, explico el procedimiento para cada VLAN:
 
-- **VLAN 30 y VLAN 50**: Requieren al menos 1024 direcciones, lo que implica una subred con máscara de 255.255.254.0 (/23).
-- **VLAN 99 y VLAN 65**: Requieren al menos 256 direcciones, lo que implica una subred con máscara de 255.255.255.0 (/24).
+### Para la **VLAN 30** y **VLAN 50**:
+- Requieren 1022 direcciones IP.
+- Se necesita al menos 1024 direcciones IP para cada VLAN. 
+  - Recordemos que el número de direcciones IP debe ser una potencia de 2, por lo que tomamos 1024 (ya que 1024 = 2^10). 
+- Necesitamos **10 bits** para los hosts en cada subred.
+
+La fórmula general para el cálculo de la cantidad de bits para los hosts es:
+
+- Donde `n` es el número de bits.
+- Restamos 2 porque una dirección IP es para la dirección de red y otra para la dirección de broadcast.
+
+Para **1024 direcciones** necesitamos una máscara de subred con **10 bits** para los hosts, lo que nos lleva a una máscara de **255.255.254.0 (/23)**.
+
+### Para la **VLAN 99** y **VLAN 65**:
+- Requieren 254 direcciones IP.
+- Se necesita al menos 256 direcciones IP para cada VLAN. 
+  - De nuevo, esto corresponde a 2^8 = 256 direcciones, por lo que tomamos **8 bits** para los hosts.
+  
+Siguiendo la misma fórmula para el cálculo de la cantidad de bits para los hosts:
+
+- En este caso, para 256 direcciones, se necesitan **8 bits** para los hosts, lo que nos lleva a una máscara de subred con **255.255.255.0 (/24)**.
+
+### Resumen de Cálculo de Subredes:
+
+- **VLAN 30 y VLAN 50**:
+  - Se requiere una subred con **10 bits** para los hosts.
+  - Máscara de subred: **255.255.254.0 (/23)**.
+  
+- **VLAN 99 y VLAN 65**:
+  - Se requiere una subred con **8 bits** para los hosts.
+  - Máscara de subred: **255.255.255.0 (/24)**.
+
 
 ### 3. Subneteo
 
