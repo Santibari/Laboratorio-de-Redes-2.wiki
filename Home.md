@@ -98,6 +98,7 @@ La siguiente tabla muestra la asignación de direcciones IP que le dimos con bas
 | TabletPC                 | 30       | 192.168.0.12         | 255.255.254.0         | 192.168.0.1            |
 | Laptop                   | 50       | 192.168.2.12         | 255.255.254.0         | 192.168.2.1            |
 | Smartphone               | 50       | 192.168.2.13         | 255.255.254.0         | 192.168.2.1            |
+| WLC 1 | 30 | 192.168.0.21 | 255.255.254.0 | 192.168.0.1 |
 
 
 
