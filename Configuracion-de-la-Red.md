@@ -12,3 +12,9 @@ configuracion de Vlans SW3
 
 configuracion de Vlans SW_DMZ
 ![image](https://github.com/user-attachments/assets/3b6dbc12-d5ce-4030-9c33-245fe41d3eef)
+
+Configuracion Router SOHO 
+![image](https://github.com/user-attachments/assets/64a0c00f-9ff3-4f65-9adf-d35a398dc8be)
+pruebas de conexion de vlans SOHO
+![image](https://github.com/user-attachments/assets/0282aff4-9bbd-43f4-b658-b2e9bc866d8c)
+
