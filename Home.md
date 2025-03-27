@@ -80,6 +80,8 @@ La siguiente tabla muestra la asignación de direcciones IP que le dimos con bas
 |--------------------------|----------|----------------------|-----------------------|------------------------|
 | Router ISP_NET           | -        | 88.106.77.3          | 255.255.255.0         | -                      |
 | Router ISP_SOHO          | -        | 172.17.3.1           | 255.255.254.0         | -                      |
+| Router ISP_TX            | -        | 185.190.95.1         | 255.255.254.0         | -                      |
+| Router ISP_BOG           | -        | 201.110.3.1          | 255.255.254.0         | -                      |
 | Router R_Servers         | -        | 172.17.3.2           | 255.255.255.0         | 172.17.3.254           |
 | Switch SW1_Intranet      | 30       | 172.17.3.3           | 255.255.254.0         | 172.17.3.1            |
 | Switch SW2_Intranet      | 50       | 172.17.3.4           | 255.255.254.0         | 172.17.3.2            |
@@ -88,8 +90,8 @@ La siguiente tabla muestra la asignación de direcciones IP que le dimos con bas
 | Switch SW_DMZ            | 99       | 172.17.3.7           | 255.255.255.0         | 172.17.3.254          |
 | Switch SW_DMZ            | 65       | 172.17.3.8           | 255.255.255.0         | 172.17.3.254          |
 | Server DHCP              | 99       | 172.17.3.9           | 255.255.255.0         | 172.17.3.254          |
-| Server Web               | 65       | 172.17.3.10          | 255.255.255.0         | 172.17.3.254          |
-| Server DNS               | 99       | 172.17.3.11          | 255.255.255.0         | 172.17.3.254          |
+| Server Web               | 65       | 185.190.95.2         | 255.255.255.0         | 172.17.3.254          |
+| Server DNS               | 99       | 185.190.95.3         | 255.255.255.0         | 172.17.3.254          |
 
 
 ### 5. Configuración de VLANs y Puertos
