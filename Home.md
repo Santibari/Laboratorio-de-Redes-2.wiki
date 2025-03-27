@@ -79,7 +79,7 @@ La siguiente tabla muestra la asignación de direcciones IP que le dimos con bas
 | **Dispositivo**          | **VLAN** | **Dirección IP**     | **Máscara de Subred** | **Puerta de Enlace**   |
 |--------------------------|----------|----------------------|-----------------------|------------------------|
 | Router ISP_NET           | -        | 88.106.77.3          | 255.255.255.0         | -                      |
-| Router ISP_SOHO          | -        | 172.17.3.1           | 255.255.254.0         | -                      |
+| Router ISP_SOHO          | -        | 172.17.33.1           | 255.255.254.0         | -                      |
 | Router ISP_TX            | -        | 185.190.95.1         | 255.255.254.0         | -                      |
 | Router ISP_BOG           | -        | 201.110.3.1          | 255.255.254.0         | -                      |
 | Router R_Servers         | -        | 172.17.3.2           | 255.255.255.0         | 172.17.3.254           |
