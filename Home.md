@@ -62,14 +62,15 @@ Siguiendo la misma fórmula para el cálculo de la cantidad de bits para los hos
 
 ### 3. Subneteo
 
-Partimos de la red `192.168.0.0/16` y dividimos las subredes de acuerdo con las necesidades de cada VLAN:
+Partimos de la red ` 172.17.3.0/24 ` y dividimos las subredes de acuerdo con las necesidades de cada VLAN:
 
-| **VLAN** | **Dirección de Red** | **Máscara de Subred** | **Dirección de Broadcast** | **Rango de Hosts**          |
-|----------|----------------------|-----------------------|----------------------------|----------------------------|
-| VLAN 30  | 192.168.0.0          | 255.255.254.0 (/23)   | 192.168.1.255             | 192.168.0.1 a 192.168.1.254|
-| VLAN 50  | 192.168.2.0          | 255.255.254.0 (/23)   | 192.168.3.255             | 192.168.2.1 a 192.168.3.254|
-| VLAN 99  | 192.168.4.0          | 255.255.255.0 (/24)   | 192.168.4.255             | 192.168.4.1 a 192.168.4.254|
-| VLAN 65  | 192.168.5.0          | 255.255.255.0 (/24)   | 192.168.5.255             | 192.168.5.1 a 192.168.5.254|
+| **VLAN** | **Subred**         | **Dirección de IP**   | **Máscara de Subred** | **Rango de IPs**        | **Dirección de Broadcast** |
+|----------|--------------------|-----------------------|-----------------------|-------------------------|----------------------------|
+| **VLAN 30** | Guest            | 172.17.3.0/24         | 255.255.255.0         | 172.17.3.1 - 172.17.3.50  | 172.17.3.255              |
+| **VLAN 50** | Internal         | 172.17.3.51/24        | 255.255.255.0         | 172.17.3.51 - 172.17.3.100 | 172.17.3.255              |
+| **VLAN 65** | Server, Printer, TI Staff | 172.17.3.101/24      | 255.255.255.0         | 172.17.3.101 - 172.17.3.150 | 172.17.3.255              |
+| **VLAN 99** | Native           | 172.17.3.151/24       | 255.255.255.0         | 172.17.3.151 - 172.17.3.200 | 172.17.3.255              |
+
 
 ### 4. Asignación de Direcciones IP a Componentes
 
