@@ -155,7 +155,8 @@ Se Probo la conexión DHCP para el PC1 dando como resultados que su conexión fu
 Pruebas de vlans:
 
 De Vlan 50 a vlan 50, Se realizaron  pruebas usando la simulación de cisco para ver la conectividad de las vlan, en este caso las la conexión entre vlan iguales dio como resultado exitoso.  
-![image](https://github.com/user-attachments/assets/6443df87-a5a8-4bd1-afc7-acac7000990d)
+
+![image](https://github.com/user-attachments/assets/3f7189be-73a3-43ec-a208-c0c4cdfff94c)
 
 
 De Vlan 50 a Vlan 30, Se realizaron pruebas usando la simulación de cisco para ver la conectividad entre vlans, donde se pudo ver que las conexiones entre estas son exitosas 
