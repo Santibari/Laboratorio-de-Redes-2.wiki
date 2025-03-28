@@ -147,8 +147,10 @@ Configuracion ISP_TX
 Condiguracion Router R_Servers
 ![image](https://github.com/user-attachments/assets/5f27bb38-f016-4876-9911-08da86487813)
 
-Pruebas de Conexion DHCP:
-![image](https://github.com/user-attachments/assets/6f6b6641-922e-434b-99e5-89b1ec12a4a0)
+Pruebas de Conexión DHCP:
+Se Probo la conexión DHCP para el PC1 dando como resultados que su conexión fue exitosa 
+![image](https://github.com/user-attachments/assets/450dbe4f-0fe1-459f-9951-c20eba15a60f)
+
 
 Pruebas de vlans:
 
