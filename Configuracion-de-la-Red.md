@@ -22,6 +22,10 @@ Configuración de server DHCP
 Configuración de Router SOHO
 ![image](https://github.com/user-attachments/assets/164cc2be-5bcc-4558-935b-f835c8358ec8)
 
+Pruebas de vlans:
+
+De Vlan 50 a vlan 50 
+![image](https://github.com/user-attachments/assets/aba9404b-15ea-40a4-bc0b-f47159dd7ca3)
 
 
 
