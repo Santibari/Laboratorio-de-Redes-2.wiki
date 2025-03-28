@@ -294,7 +294,7 @@ Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fu
 
 - VLAN 99 (Native/VLAN de gestión)
 
-###¿Cuántos dispositivos/hosts necesita cada subred?
+### ¿Cuántos dispositivos/hosts necesita cada subred?
 
 ### Asignación de VLAN y Subredes
 
@@ -305,7 +305,7 @@ Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fu
 | VLAN 65         | 254 clientes             | 256 IPs          |
 | VLAN 99         | 254 clientes             | 256 IPs      |
 
-###¿Qué dispositivos/interfaz hacen parte de cada subred?
+### ¿Qué dispositivos/interfaz hacen parte de cada subred?
 
 VLAN 30:
 
