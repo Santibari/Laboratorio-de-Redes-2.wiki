@@ -281,6 +281,19 @@ Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fu
 
 ![image](https://github.com/user-attachments/assets/511757de-cbae-4365-9258-1e28620a001d)
 
+#Resultados y Análisis
+##Diseño Estructurado
+### ¿Cuántas subredes se necesitan?
+4 subredes principales, una para cada VLAN:
+
+- VLAN 30 (Guest)
+
+- VLAN 50 (Internal)
+
+- VLAN 65 (Servers, Impresoras, TI Staff)
+
+- VLAN 99 (Native/VLAN de gestión)
+
 
 ## Contenido de la Wiki
 - [**Configuración de la Red**](./Configuracion)
