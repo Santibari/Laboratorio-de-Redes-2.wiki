@@ -161,12 +161,10 @@ De Vlan 50 a vlan 50, Se realizaron  pruebas usando la simulación de cisco para
 
 De Vlan 50 a Vlan 30, Se realizaron pruebas usando la simulación de cisco para ver la conectividad entre vlans, donde se pudo ver que las conexiones entre estas son exitosas 
 
-Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fue sagacr.net llevando a una pagina web de Redes, Usamos el Comando Ping buscando al servidor web donde se pudo ver que la conexión era correcta ademas de esto lo podemos ver de forma visual si entramos desde cualquier dispositivo.
+Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fue sagacr.net llevando a una pagina web de Redes.
 
 ![image](https://github.com/user-attachments/assets/511757de-cbae-4365-9258-1e28620a001d)
 
-
-![image](https://github.com/user-attachments/assets/49923228-f30b-4437-8e01-1d15b99f48eb)
 
 
 
