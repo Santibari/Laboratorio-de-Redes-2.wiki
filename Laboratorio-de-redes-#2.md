@@ -265,6 +265,16 @@ Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fu
 
 ![image](https://github.com/user-attachments/assets/511757de-cbae-4365-9258-1e28620a001d)
 
+## **Pregunta Punto 10**
+
+## **Pregunta Punto 11**
+Comando TCP/IP: `telnet`
+
+## **Pregunta Punto 12**
+Comando TCP/IP: `show spanning-tree`
+
+## **Pregunta Punto 13**
+
 ## Contenido de la Wiki
 - [**Configuración de la Red**](./Configuracion)
 - [**Tipos y Topologías de Red**](./Tipos_Topologias)
