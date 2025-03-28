@@ -251,20 +251,27 @@ Verifique que haya conectividad entre las PCs y dispositivos móviles pertenecie
 
 Comando TCP/IP: `ping`
 
-![image](https://github.com/user-attachments/assets/4421a977-df9c-4941-b508-ae9122043c88)
-Pruebas de vlans:
-
-De Vlan 50 a vlan 50, Se realizaron  pruebas usando la simulación de cisco para ver la conectividad de las vlan, en este caso las la conexión entre vlan iguales dio como resultado exitoso.  
+De Vlan 50 a Vlan 50, Se realizaron  pruebas usando la simulación de cisco para ver la conectividad de las vlan, en este caso las la conexión entre vlan iguales dio como resultado exitoso.  
 
 ![image](https://github.com/user-attachments/assets/3f7189be-73a3-43ec-a208-c0c4cdfff94c)
 
+De Vlan 50 a Vlan 30, Se realizaron pruebas usando la simulación de Cisco para ver la conectividad entre vlans, donde se pudo ver que las conexiones entre estas son exitosas
 
-De Vlan 50 a Vlan 30, Se realizaron pruebas usando la simulación de cisco para ver la conectividad entre vlans, donde se pudo ver que las conexiones entre estas son exitosas
+![image](https://github.com/user-attachments/assets/7f71b483-ceeb-49dc-9650-90f05df023b2)
+
 
 ## **Pregunta Punto 9**
  Si en el punto 8 encuentra problema(s) de conectividad, proponga y configure una solución al problema(s) identificado(s). Realice nuevamente las pruebas de conectividad para verificar su configuración. Capture la verificación realizada
 
 ## **Pregunta Punto 10**
+
+Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
+
+Para verificar esta información, se utilizó el comando `show spanning-tree`. Al ejecutar este comando en los switches de la red, se pudo observar que **Switch0 ** ha sido seleccionado como el puente raíz (Root Bridge). Esta designación se debe a que Switch0 presenta la prioridad más baja en comparación con los demás switches de la red, lo que le otorga la condición de raíz dentro del protocolo Spanning Tree (STP) para cada VLAN configurada. Y le permite actuar como punto de referencia central para calcular las rutas más eficientes y evitar bucles en la topología de red. (Error que sucedio al momento de la interconexion de vlans)
+
+![image](https://github.com/user-attachments/assets/838bdd07-e348-4591-81d4-d93e1bd99e09)
+
+![image](https://github.com/user-attachments/assets/1054dd10-9c15-4621-be6a-824af2f13b27)
 
 ## **Pregunta Punto 11**
 Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R_SOHO. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
@@ -275,7 +282,9 @@ Comando TCP/IP: `telnet`
 Evalúe y configure el protocolo de enrutamiento en las interfaces de red que se requieran. Anexe la evidencias de configuración.
 Hint. ¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP)?
 
-Comando TCP/IP: `show spanning-tree`
+Comando TCP/IP: `ip ospf`
+![image](https://github.com/user-attachments/assets/d894f01c-aeb5-418a-b980-77d57299d443)
+
 
 ## **Pregunta Punto 13**
 Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fue sagacr.net llevando a una pagina web de Redes.
