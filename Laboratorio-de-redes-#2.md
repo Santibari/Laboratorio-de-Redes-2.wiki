@@ -304,7 +304,25 @@ Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fu
 | VLAN 50         | 1022 clientes            | 1024 IPs   |
 | VLAN 65         | 254 clientes             | 256 IPs          |
 | VLAN 99         | 254 clientes             | 256 IPs      |
-| Enlaces ISP     | 2 IPs por enlace         | /30 o /31                       |
+
+###¿Qué dispositivos/interfaz hacen parte de cada subred?
+
+VLAN 30:
+
+VLAN 50: 
+
+VLAN 65: 
+
+VLAN 99: 
+
+### ¿Qué partes de la red usan direcciones privadas y cuáles públicas?
+
+| Tipo de Dirección | Segmento                                 | Rango                              |
+|-------------------|------------------------------------------|------------------------------------|
+| Privada           | Red interna SOHO (VLANs 30, 50, 65, 99)  | 172.17.x.x                         |
+| Pública           | ISP Routers y servidores externos        | 185.190.95.x, 201.110.3.x, 88.106.77.x |
+
+
 
 
 ## Contenido de la Wiki
