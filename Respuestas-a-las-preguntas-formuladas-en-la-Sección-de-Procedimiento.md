@@ -31,5 +31,6 @@ Para permitir el acceso desde Internet a servidores internos, redireccionando al
 - **Asignación Dinámica** `DHCP`  
 - **NAT estático:** `R_Servers`  
 
+## **Pregunta Punto 5**
 
 
