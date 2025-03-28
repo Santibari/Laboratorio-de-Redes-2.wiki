@@ -18,7 +18,5 @@ Laptops, PC1-PC4, Smartphone, Tablets, impresoras, etc.
 - Dirección IP fija para asegurar accesibilidad estable.
 
 **Routers:**  
-Interfaces WAN y LAN (por ejemplo, `R_SOHO`, `R_Servers`, `ISP_NET`, etc.) requieren IP estática para enrutamiento correcto.
+Se configuraron las interfaces WAN y LAN (`R_SOHO`, `R_Servers`, `ISP_NET`, etc.) con IP estática para un enrutamiento correcto.
 
-- Enlace con ISP (`201.110.X.X/24`) requiere IP fija asignada por el ISP.  
-- Espacio de servidores e `ISP_TX` (`185.190.92.X/23`) también debe ser estático.
