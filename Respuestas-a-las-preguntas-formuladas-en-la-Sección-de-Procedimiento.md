@@ -2,9 +2,9 @@ Pregunta Punto 4
 ¿Se requiere asignación dinámica y/o estática? ¿Dónde? ¿Traducción de direcciones de forma dinámica y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos? 
 
 * Asignación dinámica (DHCP):
-* * Dispositivos finales de la red SOHO:
+*  Dispositivos finales de la red SOHO:
 
-* * * Laptops, PC1-PC4, Smartphone, Tablets, impresoras, etc.
+Laptops, PC1-PC4, Smartphone, Tablets, impresoras, etc.
 
 Se configuraron direcciones IP dinámicas dentro del espacio 172.18.0.0 /16.
 
