@@ -126,13 +126,11 @@ Configuración de Router SOHO
 
 ![image](https://github.com/user-attachments/assets/164cc2be-5bcc-4558-935b-f835c8358ec8)
 
+![image](https://github.com/user-attachments/assets/50a1f8b9-a906-49ed-9119-11711150e490)
+
 configuracion WEB_Server
 
 ![image](https://github.com/user-attachments/assets/43debb5e-f7c5-4a9c-8929-e4dfa32b360e)
-
-configuracion Router SOHO
-
-![image](https://github.com/user-attachments/assets/50a1f8b9-a906-49ed-9119-11711150e490)
 
 configuracion Router ISP_BOG
 
