@@ -19,6 +19,8 @@ Configuración de vlans SW2
 Configuración de server DHCP
 ![image](https://github.com/user-attachments/assets/994dd5dd-ca1d-4693-a3c7-f2e559243632)
 
+Configuración de Router SOHO
+![image](https://github.com/user-attachments/assets/164cc2be-5bcc-4558-935b-f835c8358ec8)
 
 
 
