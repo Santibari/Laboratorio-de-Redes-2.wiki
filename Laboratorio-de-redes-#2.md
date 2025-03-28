@@ -261,10 +261,13 @@ Verifique que haya conectividad entre las PCs y dispositivos móviles pertenecie
 Comando TCP/IP: `ping`
 
 ## **Pregunta Punto 9**
+ Si en el punto 8 encuentra problema(s) de conectividad, proponga y configure una solución al problema(s) identificado(s). Realice nuevamente las pruebas de conectividad para verificar su configuración. Capture la verificación realizada
 
 ## **Pregunta Punto 10**
 
 ## **Pregunta Punto 11**
+Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R_SOHO. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
+
 Comando TCP/IP: `telnet`
 
 ## **Pregunta Punto 12**
