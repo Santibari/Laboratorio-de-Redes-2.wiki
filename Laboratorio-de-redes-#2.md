@@ -219,6 +219,45 @@ Para permitir el acceso desde Internet a servidores internos, redireccionando al
 - **NAT estático:** `R_Servers`  
 
 ## **Pregunta Punto 5**
+Verifique que se haya asignado correctamente las direcciones IP a cada uno de las 
+interfaces de red de nodos terminales e intermedios. ¿Qué comando TCP/IP debe utilizar? Capture la 
+verificación realizada.
+
+**Nodos Terminales**
+Comando TCP/IP: `ipconfig`
+- Tablet PC0
+- Laptop0
+- Smartphone0
+- Printer0
+- PC1
+- PC2
+- PC3
+- PC4
+- Printer1
+- DCHP_server
+- Web_Server
+- DNS Server
+- Web_Server
+- DNS Server
+
+**Nodos Intermedios**
+Comando TCP/IP: `show ip interface brief`
+- WLC1
+- SW2_Intranet
+- SW3_Intranet
+- SW1_Intranet
+- LAP1
+- R_SOHO
+- ISP_BOG
+- ISP_NET
+- ISP_TX
+- R_Servers
+- SW_DMZ
+
+
+
+
+
 
 
 
