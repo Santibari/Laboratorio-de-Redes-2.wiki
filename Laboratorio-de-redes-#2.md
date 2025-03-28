@@ -261,9 +261,6 @@ Verifique que haya conectividad entre las PCs y dispositivos móviles pertenecie
 Comando TCP/IP: `ping`
 
 ## **Pregunta Punto 9**
-Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fue sagacr.net llevando a una pagina web de Redes.
-
-![image](https://github.com/user-attachments/assets/511757de-cbae-4365-9258-1e28620a001d)
 
 ## **Pregunta Punto 10**
 
@@ -274,6 +271,7 @@ Comando TCP/IP: `telnet`
 Comando TCP/IP: `show spanning-tree`
 
 ## **Pregunta Punto 13**
+
 
 ## Contenido de la Wiki
 - [**Configuración de la Red**](./Configuracion)
