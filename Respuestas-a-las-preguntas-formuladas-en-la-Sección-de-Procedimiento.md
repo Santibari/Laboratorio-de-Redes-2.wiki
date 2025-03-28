@@ -1,4 +1,5 @@
-Pregunta Punto 4 
+**Pregunta Punto 4 **
+
 ¿Se requiere asignación dinámica y/o estática? ¿Dónde? ¿Traducción de direcciones de forma dinámica y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos? 
 
 * Asignación dinámica (DHCP):
@@ -8,9 +9,8 @@ Laptops, PC1-PC4, Smartphone, Tablets, impresoras, etc.
 
 Se configuraron direcciones IP dinámicas dentro del espacio 172.18.0.0 /16.
 
-Configuración del servidor DHCP en el dispositivo etiquetado como DHCP_Server.
-
 * Asignación estática:
+
 Servidores:
 
 DHCP_Server, Printer0, Printer1, y demás servidores en SERVERS.
