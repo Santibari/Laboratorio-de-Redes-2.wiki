@@ -247,15 +247,15 @@ Comando TCP/IP: `show ip interface brief`
 Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
 Comando TCP/IP: `show vlan`
 
-Configuración de vlans SW0
+**Configuración de Vlans SW0**
 
 ![image](https://github.com/user-attachments/assets/7aad8de2-4127-4a80-b6bf-2831b2a7d6f7)
 
-Configuración de vlans SW1
+**Configuración de Vlans SW1**
 
 ![image](https://github.com/user-attachments/assets/1e63acb2-b99f-42de-8db2-93d6fa84b504)
 
-Configuración de vlans SW2
+**Configuración de Vlans SW2**
 
 ![image](https://github.com/user-attachments/assets/79cf337e-2057-42e8-a311-ce61c28b3334)
 
