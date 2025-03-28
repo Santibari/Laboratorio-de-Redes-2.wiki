@@ -14,7 +14,7 @@ Laptops, PC1-PC4, Smartphone, Tablets, impresoras, etc.
 ### Asignación estática:
 
 **Servidores:**  
--Servidores en `SERVERS`.
+Servidores en `SERVERS`.
 - Dirección IP fija para asegurar accesibilidad estable.
 
 **Routers:**  
