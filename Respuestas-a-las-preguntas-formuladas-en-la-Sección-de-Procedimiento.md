@@ -9,13 +9,12 @@
 **Dispositivos finales de la red SOHO:**  
 Laptops, PC1-PC4, Smartphone, Tablets, impresoras, etc.
 
-- Se configuraron direcciones IP dinámicas dentro del espacio `172.18.0.0/16`.
+- Se configuraron direcciones IP dinámicas dentro del espacio `172.17.3.0/24`.
 
 ### Asignación estática:
 
 **Servidores:**  
-DHCP_Server, Printer0, Printer1, y demás servidores en `SERVERS`.
-
+-Servidores en `SERVERS`.
 - Dirección IP fija para asegurar accesibilidad estable.
 
 **Routers:**  
