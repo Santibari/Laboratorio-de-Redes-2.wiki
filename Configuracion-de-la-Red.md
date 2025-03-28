@@ -25,6 +25,21 @@ Configuración de Router SOHO
 configuracion WEB_Server
 ![image](https://github.com/user-attachments/assets/43debb5e-f7c5-4a9c-8929-e4dfa32b360e)
 
+configuracion Router SOHO
+![image](https://github.com/user-attachments/assets/50a1f8b9-a906-49ed-9119-11711150e490)
+
+configuracion Router ISP_BOG
+![image](https://github.com/user-attachments/assets/f83de193-f0aa-45ab-b1d1-ae3cd7d9f9fd)
+
+configuracion Router ISP_NET
+![image](https://github.com/user-attachments/assets/8c19cee2-c27a-4bf5-bd55-4b505a6fa244)
+
+Configuracion ISP_TX
+![image](https://github.com/user-attachments/assets/d5a3878b-e364-4316-9fc8-a8244ff030fb)
+
+Condiguracion Router R_Servers
+![image](https://github.com/user-attachments/assets/5f27bb38-f016-4876-9911-08da86487813)
+
 
 Pruebas de vlans:
 
