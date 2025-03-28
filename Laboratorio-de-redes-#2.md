@@ -124,9 +124,6 @@ Configuración de server DHCP
 
 Configuración de Router SOHO
 
-![image](https://github.com/user-attachments/assets/b102c591-7677-43bd-92db-dbb43febcb60)
-
-
 ![image](https://github.com/user-attachments/assets/164cc2be-5bcc-4558-935b-f835c8358ec8)
 
 configuracion WEB_Server
@@ -237,6 +234,7 @@ Comando TCP/IP: `show ip interface brief`
 - SW1_Intranet
 - LAP1
 - R_SOHO
+![image](https://github.com/user-attachments/assets/b102c591-7677-43bd-92db-dbb43febcb60)
 - ISP_BOG
 - ISP_NET
 - ISP_TX
@@ -259,9 +257,12 @@ Comando TCP/IP: `show vlan`
 
 ![image](https://github.com/user-attachments/assets/79cf337e-2057-42e8-a311-ce61c28b3334)
 
+## **Pregunta Punto 8**
+Verifique que haya conectividad entre las PCs y dispositivos móviles pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs y dispositivos móviles tienen conectividad con su puerta de enlace? ¿Por qué? ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué? Capture la verificación realizada
 
+Comando TCP/IP: `ping`
 
-
+## **Pregunta Punto 9**
 ## Contenido de la Wiki
 - [**Configuración de la Red**](./Configuracion)
 - [**Tipos y Topologías de Red**](./Tipos_Topologias)
