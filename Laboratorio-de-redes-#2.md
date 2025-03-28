@@ -78,7 +78,7 @@ La siguiente tabla muestra la asignación de direcciones IP que le dimos con bas
 
 | **Dispositivo**          | **VLAN** | **Dirección IP**     | **Máscara de Subred** | **Puerta de Enlace**   |
 |--------------------------|----------|----------------------|-----------------------|------------------------|
-| Router ISP_NET           | -        | 88.106.77.3          | 255.255.255.0         | -                      |
+| Router ISP_NET           | -        | 86.106.77.3          | 255.255.255.0         | -                      |
 | Router ISP_SOHO          | -        | 172.17.33.1           | 255.255.254.0         | -                      |
 | Router ISP_TX            | -        | 185.190.95.1         | 255.255.254.0         | -                      |
 | Router ISP_BOG           | -        | 201.110.3.1          | 255.255.254.0         | -                      |
@@ -321,6 +321,16 @@ VLAN 99:
 |-------------------|------------------------------------------|------------------------------------|
 | Privada           | Red interna SOHO (VLANs 30, 50, 65, 99)  | 172.17.3.0                       |
 | Pública           | Routers y servidores externos        | 185.190.95.0, 201.110.3.0, 86.106.77.3 |
+
+### ¿Cómo se asignarán las direcciones a dispositivos/interfaz?
+
+
+| Tipo de Dispositivo     | Método de Asignación           |
+|-------------------------|-------------------------------|
+| PCs, móviles, etc            | DHCP automático               |
+| Routers                 | IP estática manual            |
+| Servidores              | IP estática manual            |
+| Switches de gestión     | IP estática en VLAN           |
 
 
 
