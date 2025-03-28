@@ -271,6 +271,9 @@ Verifique que sea posible hacer Telnet desde un PC a los demás switches y al ro
 Comando TCP/IP: `telnet`
 
 ## **Pregunta Punto 12**
+Evalúe y configure el protocolo de enrutamiento en las interfaces de red que se requieran. Anexe la evidencias de configuración.
+Hint. ¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP)?
+
 Comando TCP/IP: `show spanning-tree`
 
 ## **Pregunta Punto 13**
