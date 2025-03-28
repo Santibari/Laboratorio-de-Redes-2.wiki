@@ -26,6 +26,10 @@ Se configuraron las interfaces WAN y LAN (`R_SOHO`, `R_Servers`, `ISP_NET`, etc.
 **NAT estático:**
 Para permitir el acceso desde Internet a servidores internos, redireccionando al Web_Server y DNS_Server.
 
-Se configura en R_Servers para mapear direcciones públicas a privadas específicas.
+### Servicios y terminales:
+
+- **Asignación Dinámica** `DHCP`  
+- **NAT estático:** ``  
+
 
 
