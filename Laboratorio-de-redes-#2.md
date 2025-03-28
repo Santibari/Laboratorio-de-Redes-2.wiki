@@ -281,8 +281,8 @@ Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fu
 
 ![image](https://github.com/user-attachments/assets/511757de-cbae-4365-9258-1e28620a001d)
 
-#Resultados y Análisis
-##Diseño Estructurado
+# Resultados y Análisis
+## Diseño Estructurado
 ### ¿Cuántas subredes se necesitan?
 4 subredes principales, una para cada VLAN:
 
