@@ -7,8 +7,8 @@
 ### Asignación dinámica (DHCP):
 
 **Dispositivos finales de la red SOHO:**  
-Laptops, PC1-PC4, Smartphone, Tablets, impresoras, etc.
 
+- Laptops, PC1-PC4, Smartphone, Tablets, impresoras, etc.
 - Se configuraron direcciones IP dinámicas dentro del espacio `172.17.3.0/24`.
 
 ### Asignación estática:
