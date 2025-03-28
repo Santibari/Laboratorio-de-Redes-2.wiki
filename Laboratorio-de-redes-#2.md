@@ -147,6 +147,8 @@ Configuracion ISP_TX
 Condiguracion Router R_Servers
 ![image](https://github.com/user-attachments/assets/5f27bb38-f016-4876-9911-08da86487813)
 
+Pruebas de Conexion DHCP:
+![image](https://github.com/user-attachments/assets/6f6b6641-922e-434b-99e5-89b1ec12a4a0)
 
 Pruebas de vlans:
 
