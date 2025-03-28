@@ -319,8 +319,8 @@ VLAN 99:
 
 | Tipo de Dirección | Segmento                                 | Rango                              |
 |-------------------|------------------------------------------|------------------------------------|
-| Privada           | Red interna SOHO (VLANs 30, 50, 65, 99)  | 172.17.x.x                         |
-| Pública           | ISP Routers y servidores externos        | 185.190.95.x, 201.110.3.x, 88.106.77.x |
+| Privada           | Red interna SOHO (VLANs 30, 50, 65, 99)  | 172.17.3.0                       |
+| Pública           | Routers y servidores externos        | 185.190.95.0, 201.110.3.0, 86.106.77.3 |
 
 
 
