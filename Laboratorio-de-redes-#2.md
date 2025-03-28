@@ -156,16 +156,6 @@ Se Probo la conexión DHCP para el PC1 dando como resultados que su conexión fu
 ![image](https://github.com/user-attachments/assets/450dbe4f-0fe1-459f-9951-c20eba15a60f)
 
 
-Pruebas de vlans:
-
-De Vlan 50 a vlan 50, Se realizaron  pruebas usando la simulación de cisco para ver la conectividad de las vlan, en este caso las la conexión entre vlan iguales dio como resultado exitoso.  
-
-![image](https://github.com/user-attachments/assets/3f7189be-73a3-43ec-a208-c0c4cdfff94c)
-
-
-De Vlan 50 a Vlan 30, Se realizaron pruebas usando la simulación de cisco para ver la conectividad entre vlans, donde se pudo ver que las conexiones entre estas son exitosas 
-
-
 
 # Respuestas a las preguntas formuladas en la Sección de Procedimiento
 
@@ -258,7 +248,18 @@ Comando TCP/IP: `show vlan`
 ## **Pregunta Punto 8**
 Verifique que haya conectividad entre las PCs y dispositivos móviles pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs y dispositivos móviles tienen conectividad con su puerta de enlace? ¿Por qué? ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué? Capture la verificación realizada
 
+
 Comando TCP/IP: `ping`
+
+![image](https://github.com/user-attachments/assets/4421a977-df9c-4941-b508-ae9122043c88)
+Pruebas de vlans:
+
+De Vlan 50 a vlan 50, Se realizaron  pruebas usando la simulación de cisco para ver la conectividad de las vlan, en este caso las la conexión entre vlan iguales dio como resultado exitoso.  
+
+![image](https://github.com/user-attachments/assets/3f7189be-73a3-43ec-a208-c0c4cdfff94c)
+
+
+De Vlan 50 a Vlan 30, Se realizaron pruebas usando la simulación de cisco para ver la conectividad entre vlans, donde se pudo ver que las conexiones entre estas son exitosas
 
 ## **Pregunta Punto 9**
  Si en el punto 8 encuentra problema(s) de conectividad, proponga y configure una solución al problema(s) identificado(s). Realice nuevamente las pruebas de conectividad para verificar su configuración. Capture la verificación realizada
@@ -332,8 +333,9 @@ VLAN 99:
 | Servidores              | IP estática manual            |
 | Switches de gestión     | IP estática en VLAN           |
 
+### Tabla de Subneteo y direccionamiento de la red
 
-
+Este elemento se encuentra en la parte superior del Paso 3 del procedimiento.
 
 ## Contenido de la Wiki
 - [**Configuración de la Red**](./Configuracion)
