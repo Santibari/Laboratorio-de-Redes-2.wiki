@@ -29,7 +29,7 @@ Para permitir el acceso desde Internet a servidores internos, redireccionando al
 ### Servicios y terminales:
 
 - **Asignación Dinámica** `DHCP`  
-- **NAT estático:** ``  
+- **NAT estático:** `R_Servers`  
 
 
 
