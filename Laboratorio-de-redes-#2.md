@@ -165,9 +165,7 @@ De Vlan 50 a vlan 50, Se realizaron  pruebas usando la simulación de cisco para
 
 De Vlan 50 a Vlan 30, Se realizaron pruebas usando la simulación de cisco para ver la conectividad entre vlans, donde se pudo ver que las conexiones entre estas son exitosas 
 
-Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fue sagacr.net llevando a una pagina web de Redes.
 
-![image](https://github.com/user-attachments/assets/511757de-cbae-4365-9258-1e28620a001d)
 
 # Respuestas a las preguntas formuladas en la Sección de Procedimiento
 
@@ -263,6 +261,10 @@ Verifique que haya conectividad entre las PCs y dispositivos móviles pertenecie
 Comando TCP/IP: `ping`
 
 ## **Pregunta Punto 9**
+Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fue sagacr.net llevando a una pagina web de Redes.
+
+![image](https://github.com/user-attachments/assets/511757de-cbae-4365-9258-1e28620a001d)
+
 ## Contenido de la Wiki
 - [**Configuración de la Red**](./Configuracion)
 - [**Tipos y Topologías de Red**](./Tipos_Topologias)
