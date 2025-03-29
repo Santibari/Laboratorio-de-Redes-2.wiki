@@ -119,6 +119,8 @@ En la parte inferior de la imagen, se muestra la topología de la sala de redes,
 
 ### Vista de Topología de red
 
+![image](https://github.com/user-attachments/assets/39de2b7f-8cf0-4136-9ad9-6bee72306872)
+
 Esta imagen presenta una red SOHO (Small Office/Home Office) con una estructura organizada y segmentada. Los elementos clave incluyen:
 
 - Segmentación de la Red en VLANs
@@ -141,9 +143,6 @@ Los **switches** conectan los dispositivos terminales entre sí y permiten la co
 
 - Conectividad y Acceso a Servicios
 Los usuarios dentro de la red SOHO pueden acceder a servicios web a través de los servidores dedicados, y la red está configurada para garantizar un acceso adecuado a recursos tanto internos (como impresoras y PCs) como externos (Internet y servicios de proveedores).
-
-![image](https://github.com/user-attachments/assets/39de2b7f-8cf0-4136-9ad9-6bee72306872)
-
 
 ### Configuración de server DHCP
 
