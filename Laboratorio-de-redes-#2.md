@@ -392,9 +392,17 @@ Este elemento se encuentra en la parte superior del Paso 3 del procedimiento.
 
 ## Retos Presentados durante el desarrollo de la practica
 
-El primer reto fue que el servidor DHCP no asigna las direcciones ips, este error
+El primer reto fue que el servidor DHCP no asigna las direcciones ips. El problema con el servidor DHCP que no asignaba direcciones IP se resolvió verificando la configuración del servidor y asegurándose de que el rango de direcciones IP no tuviera conflictos con las direcciones estáticas ya asignadas. Además, se revisó la conectividad de red y las configuraciones de VLAN para garantizar que el tráfico DHCP llegara correctamente al servidor. Tras reiniciar el servicio DHCP y confirmar que los dispositivos estaban configurados para obtener direcciones automáticamente, el servidor comenzó a asignar las IPs correctamente.
 
 ![image](https://github.com/user-attachments/assets/85d8ee01-fa29-420a-a334-7ba6c79a9812)
+
+![image](https://github.com/user-attachments/assets/7500ddea-bc50-4eb5-b57b-d9a3a461aed6)
+
+El segundo reto ocurrió al configurar el punto de acceso (Access Point) y el controlador de red inalámbrica (WLC), ya que, al intentar integrarlos en la red SOHO, el dispositivo no cargaba correctamente. Para solucionar este problema, seguimos los consejos proporcionados en clase y decidimos configurar el punto de acceso y el WLC en un PC independiente. Una vez completada la configuración, los reincorporamos a la topología inicial, lo que permitió que funcionaran correctamente en la red.
+
+![image](https://github.com/user-attachments/assets/18f11247-fbdb-45b5-bce3-9b27ef2935b5)
+
+![image](https://github.com/user-attachments/assets/aa3c320d-23a0-4d4f-9d2a-8c3a79c56f9a)
 
 
 # Conclusiones del Laboratorio de Redes SOHO  
