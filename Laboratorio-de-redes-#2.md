@@ -174,17 +174,25 @@ La imagen muestra la configuración de un servidor web (`WEB_Server`) en Cisco P
 
 ### Configuración Router ISP_BOG
 
+En la configuración del router **ISP_BOG**, se observa que se ha configurado la interfaz **Serial0/3/0** con la dirección IP `10.10.10.2 255.255.255.252` y la interfaz **Serial0/3/1** con la dirección IP `10.10.10.3 255.255.255.252`. El proceso de configuración comienza con la habilitación de las interfaces, y se observa que la interfaz **Serial0/3/0** cambia de estado varias veces entre "up" y "down", lo que podría indicar una fluctuación en la conexión física o un problema de configuración. Luego, se realizan ajustes en las direcciones IP y se corrigen los errores al configurar las interfaces con las máscaras de subred correctas.
+
 ![image](https://github.com/user-attachments/assets/f83de193-f0aa-45ab-b1d1-ae3cd7d9f9fd)
 
 ### Configuración Router ISP_NET
+
+El router **ISP_NET** tiene configurada la interfaz **Serial0/3/0** con la dirección IP `10.10.10.4 255.255.255.252` y la interfaz **Serial0/3/1** con la dirección IP `10.10.10.5 255.255.255.252`. La configuración muestra que se están realizando ajustes en las interfaces seriales para habilitar la conectividad. Después de configurar las interfaces, el router ISP_NET está listo para ser utilizado en el enrutamiento de tráfico entre las redes internas y externas, permitiendo la conectividad entre el resto de los routers y dispositivos en la red.
 
 ![image](https://github.com/user-attachments/assets/8c19cee2-c27a-4bf5-bd55-4b505a6fa244)
 
 ### Configuración ISP_TX
 
+La configuración del router **ISP_TX** muestra que la interfaz **Serial0/3/0** está configurada con la dirección IP `10.10.10.6 255.255.255.252` y la interfaz **Serial0/3/1** con la dirección IP `10.10.10.7 255.255.255.252`. La configuración incluye un ajuste de direcciones IP para cada interfaz serial, lo que asegura que las rutas entre los routers se mantengan adecuadas. Al igual que en los otros routers, se observa el cambio de estado de las interfaces, lo que puede indicar que las interfaces se están habilitando correctamente o que hay problemas con la conectividad de las mismas.
+
 ![image](https://github.com/user-attachments/assets/d5a3878b-e364-4316-9fc8-a8244ff030fb)
 
 ### Configuración Router R_Servers
+
+En el router **R_Servers**, se configuran las interfaces **Serial0/3/0** y **Serial0/3/1** con las direcciones IP `10.10.10.6 255.255.255.252` y `10.10.10.7 255.255.255.252`, respectivamente. Se utilizan las direcciones IP para permitir la conectividad entre las diferentes interfaces de los routers conectados y para garantizar que la red de servidores tenga la capacidad de recibir y enviar tráfico a través de las interfaces correctas. Como en las otras configuraciones, las interfaces seriales están activadas y configuradas para establecer una conexión estable entre los dispositivos de la red.
 
 ![image](https://github.com/user-attachments/assets/5f27bb38-f016-4876-9911-08da86487813)
 
