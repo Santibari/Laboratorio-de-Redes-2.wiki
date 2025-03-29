@@ -230,7 +230,7 @@ Para permitir el acceso desde Internet a servidores internos, redireccionando al
 ### Servicios y terminales:
 
 - **Asignación Dinámica** `DHCP`  
-- **NAT estático:** `R_Servers`  
+- **NAT estático:** `R_SOHO`  
 
 ### Pruebas de Conexión DHCP para nodos terminales:
 
