@@ -300,6 +300,9 @@ Para verificar esta información, se utilizó el comando `show spanning-tree`. A
 ## **Pregunta Punto 11**
 Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R_SOHO. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
 
+![image](https://github.com/user-attachments/assets/5924d39d-3514-4498-b139-1627ef233444)
+
+
 Comando TCP/IP: `telnet`
 
 ## **Pregunta Punto 12**
