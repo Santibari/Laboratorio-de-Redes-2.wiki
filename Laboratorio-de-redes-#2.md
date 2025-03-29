@@ -369,6 +369,8 @@ Este elemento se encuentra en la parte superior del Paso 3 del procedimiento.
 
 ### Flujo Bidireccional de Datos
 [Demostración](video_flujo.gif)
+![Demonstración](https://github.com/Santibari/Laboratorio-de-Redes-2/main/video_flujo.gif)
+
 
 ## Contenido de la Wiki
 - [**Configuración de la Red**](./Configuracion)
