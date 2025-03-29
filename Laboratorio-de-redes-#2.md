@@ -388,7 +388,14 @@ VLAN 99: native
 Este elemento se encuentra en la parte superior del Paso 3 del procedimiento.
 
 ### Flujo Bidireccional de Datos
-![Demostración](https://github.com/Santibari/Laboratorio-de-Redes-2/raw/main/video_flujo.gif)
+![Demostración](https://github.com/Santibari/Laboratorio-de-Redes-2/raw/main/video_flujo.gif)}
+
+## Retos Presentados durante el desarrollo de la practica
+
+El primer reto fue que el servidor DHCP no asigna las direcciones ips, este error
+
+![image](https://github.com/user-attachments/assets/85d8ee01-fa29-420a-a334-7ba6c79a9812)
+
 
 # Conclusiones del Laboratorio de Redes SOHO  
 
