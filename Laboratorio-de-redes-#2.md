@@ -98,10 +98,10 @@ La siguiente tabla muestra la asignación de direcciones IP que le dimos con bas
 
 La asignación de puertos en los switches según las VLANs es la siguiente:
 
-- **VLAN 30**: Puertos 1-10 en el Switch SW1.
-- **VLAN 50**: Puertos 11-20 en el Switch SW1.
-- **VLAN 99**: Puertos 21-30 en el Switch SW_DMZ.
-- **VLAN 65**: Puertos 31-40 en el Switch SW_DMZ.
+- **VLAN 30**: Fa0/0 - 1.
+- **VLAN 50**: Fa0/13 FA0/2.
+- **VLAN 99**: nativa
+- **VLAN 65**: Fa0/4 - 5 y Fa0/24.
 
 ### 6. Configuración de Enlaces de Red
 
