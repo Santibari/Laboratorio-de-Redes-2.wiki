@@ -152,7 +152,11 @@ En la topología de red que vimos antes, el servidor DHCP proporcionará direcci
 
 ### Configuración de Router SOHO
 
+La configuración del router SOHO, representada en las imágenes, muestra cómo se gestionan las interfaces utilizando Cisco IOS para establecer la conectividad en una red. En primer lugar, se observa la configuración de las interfaces, como **Serial0/3/0** y **FastEthernet0/1**, donde se asignan direcciones IP estáticas (por ejemplo, `10.10.10.1` con la máscara de subred `255.0.0.0`). En la salida del comando `show ip interface brief`, se puede ver el estado de estas interfaces, algunas de las cuales están "administrativamente abajo" (`down`), lo que indica que no están habilitadas o activadas. Las interfaces **Serial0/3/1** y **Serial0/3/0** también cambian de estado entre "up" y "down", lo que refleja los cambios en la conectividad física de las interfaces, mientras que las interfaces de **FastEthernet** están configuradas y operativas para permitir la comunicación dentro de la red interna.
+
 ![image](https://github.com/user-attachments/assets/164cc2be-5bcc-4558-935b-f835c8358ec8)
+
+En cuanto a las rutas, el comando `show ip route` muestra las conexiones de red configuradas en el router. Las rutas indican que el router tiene acceso directo a varias redes a través de sus interfaces **FastEthernet**, lo que asegura la conectividad dentro de la red local. Sin embargo, el comando también revela que no se ha configurado una **puerta de enlace por defecto**, lo que significa que el router no tiene una ruta predeterminada para dirigir el tráfico hacia redes externas. Esta configuración es fundamental para establecer un enrutamiento adecuado dentro de la red y garantizar que los dispositivos conectados al router puedan comunicarse eficazmente con otros dispositivos dentro y fuera de la red SOHO.
 
 ![image](https://github.com/user-attachments/assets/50a1f8b9-a906-49ed-9119-11711150e490)
 
