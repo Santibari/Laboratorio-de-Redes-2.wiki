@@ -146,6 +146,8 @@ Los usuarios dentro de la red SOHO pueden acceder a servicios web a través de l
 
 ### Configuración de server DHCP
 
+En la topología de red que vimos antes, el servidor DHCP proporcionará direcciones IP dinámicamente a los dispositivos en cada VLAN. Esto permite a los PCs y otros dispositivos conectados a las VLANs 99, 65, 50, y 30 obtener sus direcciones IP sin necesidad de una configuración manual.
+
 ![image](https://github.com/user-attachments/assets/994dd5dd-ca1d-4693-a3c7-f2e559243632)
 
 ### Configuración de Router SOHO
