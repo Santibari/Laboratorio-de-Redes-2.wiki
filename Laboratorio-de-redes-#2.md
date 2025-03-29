@@ -105,19 +105,19 @@ La asignación de puertos en los switches según las VLANs es la siguiente:
 
 ### 6. Configuración de Enlaces de Red
 
-###Vista de Racks:
+### Vista de Racks:
 
 En esta parte se puede ver l imagen de los racks de equipos donde se encuentran los dispositivos de red, como los switches y routers. Se puede observar que en cada rack hay varios equipos colocados de manera ordenada, lo cual es típico en un entorno de red donde se agrupan los dispositivos de forma que sea fácil mantenerlos y gestionarlos.
 
 ![image](https://github.com/user-attachments/assets/5f124c6f-4a68-46f9-9ad6-492ed0ce9455)
 
-###Vista sala de redes:
+### Vista sala de redes:
 
 En la parte inferior de la imagen, se muestra la topología de la sala de redes, que es donde están ubicados los dispositivos finales como PCs y otros equipos.
 
 ![image](https://github.com/user-attachments/assets/6b4cd1c0-b625-4b2b-a2d4-f689dddfbe2f)
 
-###Vista de Topología de red
+### Vista de Topología de red
 
 Esta imagen presenta una red SOHO (Small Office/Home Office) con una estructura organizada y segmentada. Los elementos clave incluyen:
 
@@ -145,37 +145,37 @@ Los usuarios dentro de la red SOHO pueden acceder a servicios web a través de l
 ![image](https://github.com/user-attachments/assets/39de2b7f-8cf0-4136-9ad9-6bee72306872)
 
 
-###Configuración de server DHCP
+### Configuración de server DHCP
 
 ![image](https://github.com/user-attachments/assets/994dd5dd-ca1d-4693-a3c7-f2e559243632)
 
-###Configuración de Router SOHO
+### Configuración de Router SOHO
 
 ![image](https://github.com/user-attachments/assets/164cc2be-5bcc-4558-935b-f835c8358ec8)
 
 ![image](https://github.com/user-attachments/assets/50a1f8b9-a906-49ed-9119-11711150e490)
 
-###Configuracion WEB_Server
+### Configuración WEB_Server
 
 ![image](https://github.com/user-attachments/assets/43debb5e-f7c5-4a9c-8929-e4dfa32b360e)
 
-###Configuracion Router ISP_BOG
+### Configuración Router ISP_BOG
 
 ![image](https://github.com/user-attachments/assets/f83de193-f0aa-45ab-b1d1-ae3cd7d9f9fd)
 
-###Configuracion Router ISP_NET
+### Configuración Router ISP_NET
 
 ![image](https://github.com/user-attachments/assets/8c19cee2-c27a-4bf5-bd55-4b505a6fa244)
 
-###Configuracion ISP_TX
+### Configuración ISP_TX
 
 ![image](https://github.com/user-attachments/assets/d5a3878b-e364-4316-9fc8-a8244ff030fb)
 
-###Condiguracion Router R_Servers
+### Configuración Router R_Servers
 
 ![image](https://github.com/user-attachments/assets/5f27bb38-f016-4876-9911-08da86487813)
 
-###Pruebas de Conexión DHCP:
+### Pruebas de Conexión DHCP:
 Se Probo la conexión DHCP para el PC1 dando como resultados que su conexión fue exitosa 
 
 ![image](https://github.com/user-attachments/assets/450dbe4f-0fe1-459f-9951-c20eba15a60f)
