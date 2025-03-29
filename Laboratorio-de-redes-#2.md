@@ -494,3 +494,8 @@ Además, permitió comprender la relevancia de herramientas de diagnóstico para
    [Online]. Available: [https://itexamanswers.net/ccna-2-v7-0-curriculum-module-4-inter-vlan-routing.html#google_vignette](https://itexamanswers.net/ccna-2-v7-0-curriculum-module-4-inter-vlan-routing.html#google_vignette).  
    [Accessed: 28-Mar-2025].  
 
+### Anexos
+
+En la parte de Code podrás encontrar el laboratorio de redes al igual que los archivos .txt y las actas de reunión. y en el siguiente link se encuentra el video explicativo de este laboratorio. 
+
+https://unisabanaedu-my.sharepoint.com/:v:/r/personal/santiagobari_unisabana_edu_co/Documents/Recordings/Call%20with%20Cristian%20and%201%20other-20250328_222944-Meeting%20Recording.mp4?csf=1&web=1&e=x6Ie3p&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
