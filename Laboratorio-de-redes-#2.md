@@ -128,15 +128,15 @@ Configuración de Router SOHO
 
 ![image](https://github.com/user-attachments/assets/50a1f8b9-a906-49ed-9119-11711150e490)
 
-configuracion WEB_Server
+Configuracion WEB_Server
 
 ![image](https://github.com/user-attachments/assets/43debb5e-f7c5-4a9c-8929-e4dfa32b360e)
 
-configuracion Router ISP_BOG
+Configuracion Router ISP_BOG
 
 ![image](https://github.com/user-attachments/assets/f83de193-f0aa-45ab-b1d1-ae3cd7d9f9fd)
 
-configuracion Router ISP_NET
+Configuracion Router ISP_NET
 
 ![image](https://github.com/user-attachments/assets/8c19cee2-c27a-4bf5-bd55-4b505a6fa244)
 
@@ -289,6 +289,9 @@ Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fu
 
 ![image](https://github.com/user-attachments/assets/511757de-cbae-4365-9258-1e28620a001d)
 
+## **Pregunta Punto 14**
+No se requirió ningún servicio adicional para el funcionamiento del la red SOHO 
+
 # Resultados y Análisis
 ## Diseño Estructurado
 ### ¿Cuántas subredes se necesitan?
@@ -315,13 +318,13 @@ Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fu
 
 ### ¿Qué dispositivos/interfaz hacen parte de cada subred?
 
-VLAN 30:
+VLAN 30:PC2-PC4, tablet
 
-VLAN 50: 
+VLAN 50: PC1-PC3, tablet 
 
-VLAN 65: 
+VLAN 65: DHCP Printer1-2, laptop
 
-VLAN 99: 
+VLAN 99: native
 
 ### ¿Qué partes de la red usan direcciones privadas y cuáles públicas?
 
