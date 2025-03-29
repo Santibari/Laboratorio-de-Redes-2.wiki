@@ -390,6 +390,53 @@ Este elemento se encuentra en la parte superior del Paso 3 del procedimiento.
 ### Flujo Bidireccional de Datos
 ![Demostración](https://github.com/Santibari/Laboratorio-de-Redes-2/raw/main/video_flujo.gif)
 
+# Conclusiones del Laboratorio de Redes SOHO  
+
+La implementación de esta red SOHO permitió aplicar múltiples conceptos fundamentales en redes de datos, asegurando una configuración óptima y funcional. A continuación, se presentan las conclusiones más relevantes del proceso:
+
+## 1️⃣ Diseño estructurado y segmentación eficiente  
+La segmentación de la red mediante *VLANs* permitió una mejor organización de los dispositivos, asegurando una distribución adecuada del tráfico y evitando la saturación de la red. Además, la separación por VLANs mejoró la seguridad al restringir la comunicación entre grupos de dispositivos según su función.  
+
+## 2️⃣ Asignación adecuada de direcciones IP  
+Se implementó una estrategia de direccionamiento combinando *IPs dinámicas y estáticas*, lo que permitió optimizar la gestión de direcciones dentro de la red.  
+
+- Los *servidores y dispositivos críticos* fueron configurados con *direcciones IP estáticas* para garantizar estabilidad y accesibilidad.  
+- Los *dispositivos finales* recibieron direcciones de manera dinámica a través del *servidor DHCP*.  
+
+## 3️⃣ Interconectividad entre VLANs y pruebas de conectividad  
+Mediante la configuración de *Inter-VLAN Routing*, se estableció una comunicación eficiente entre las diferentes VLANs, asegurando que los dispositivos pudieran interactuar sin problemas.  
+
+Las pruebas realizadas con comandos como:  
+- ping  
+- show vlan  
+- ipconfig  
+
+confirmaron que la conectividad se estableció correctamente y que los dispositivos se comunicaban de acuerdo con la configuración prevista.  
+
+## 4️⃣ Implementación de NAT y acceso externo  
+Para permitir el acceso a los servidores internos desde Internet, se configuró *NAT estático*, asegurando que los servicios esenciales como el servidor web y el servidor DNS fueran accesibles de manera controlada y segura.  
+
+Esta configuración garantizó la disponibilidad de los recursos internos sin comprometer la seguridad de la red.  
+
+## 5️⃣ Prevención de bucles de red con STP  
+La activación del protocolo *Spanning Tree (STP)* permitió evitar bucles dentro de la red, mejorando la estabilidad y asegurando un flujo de tráfico eficiente entre los dispositivos conectados a los switches.  
+
+Se verificó que *Switch0 fue asignado como puente raíz* debido a su menor prioridad, consolidando la estructura de la red.  
+
+## 6️⃣ Optimización del enrutamiento con OSPF  
+Para garantizar una distribución eficiente del tráfico entre los routers, se implementó el protocolo de enrutamiento *OSPF*, lo que permitió una actualización dinámica de las rutas y una mejor gestión del tráfico dentro de la red.  
+
+## 7️⃣ Accesibilidad y gestión remota de la red  
+Se habilitó el acceso remoto a través de *Telnet*, lo que permitió administrar los switches y routers de manera remota, facilitando la gestión y monitoreo de la red sin necesidad de acceso físico a los dispositivos.  
+
+## 8️⃣ Resultados obtenidos y aprendizajes clave  
+La implementación de esta red demostró la importancia de:  
+
+- Un *diseño bien estructurado*.  
+- La *correcta asignación de direcciones IP*.  
+- La *configuración de protocolos esenciales* para garantizar una conectividad eficiente y segura.  
+
+Además, permitió comprender la relevancia de herramientas de diagnóstico para la verificación y solución de problemas en redes de datos. 🚀
 
 ### Referenicas
 1. **Configuración básica de VLANs y enrutamiento InterVLAN**  
