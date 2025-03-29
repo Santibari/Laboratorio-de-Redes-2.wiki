@@ -121,25 +121,25 @@ En la parte inferior de la imagen, se muestra la topología de la sala de redes,
 
 Esta imagen presenta una red SOHO (Small Office/Home Office) con una estructura organizada y segmentada. Los elementos clave incluyen:
 
-Segmentación de la Red en VLANs
+- Segmentación de la Red en VLANs
 La red está dividida en varias VLANs (65, 50, 30), lo que permite una segmentación eficiente del tráfico y la organización de los dispositivos de la red. Cada VLAN está conectada a un router que gestiona el enrutamiento y la interconexión entre las VLANs.
 
-Red SOHO
+- Red SOHO
 El **router SOHO** actúa como el dispositivo central que conecta la red interna con la red externa a través del router ISP_NET. Este router está configurado para manejar varias interfaces, lo que permite la conectividad de los dispositivos dentro de la red interna, como PCs, impresoras y dispositivos móviles.
 
-Conexión a Internet
+- Conexión a Internet
 La red está conectada a **Internet** mediante el router ISP_NET. Este enrutador gestiona el tráfico de salida y entrada de la red SOHO, proporcionando acceso a recursos externos y servicios en línea a los dispositivos internos.
 
-Servidores
+- Servidores
 Se observan **servidores dedicados** dentro de la topología, como servidores DNS, DHCP y Web. Estos servidores proporcionan servicios esenciales para la red SOHO, como la asignación de direcciones IP (DHCP), la resolución de nombres (DNS), y el alojamiento de contenido web.
 
-Dispositivos Terminales
+- Dispositivos Terminales
 La topología incluye una variedad de dispositivos terminales conectados a la red, tales como PCs, laptops, smartphones y otros dispositivos de red como impresoras. Estos dispositivos están conectados a los switches, que permiten la comunicación eficiente dentro de la red local.
 
-Enlaces Físicos y Switches
+- Enlaces Físicos y Switches
 Los **switches** conectan los dispositivos terminales entre sí y permiten la comunicación dentro de cada VLAN. Los enlaces físicos entre dispositivos, como el uso de cables entre routers y switches, son fundamentales para la conectividad en la red.
 
-Conectividad y Acceso a Servicios
+- Conectividad y Acceso a Servicios
 Los usuarios dentro de la red SOHO pueden acceder a servicios web a través de los servidores dedicados, y la red está configurada para garantizar un acceso adecuado a recursos tanto internos (como impresoras y PCs) como externos (Internet y servicios de proveedores).
 
 ![image](https://github.com/user-attachments/assets/39de2b7f-8cf0-4136-9ad9-6bee72306872)
