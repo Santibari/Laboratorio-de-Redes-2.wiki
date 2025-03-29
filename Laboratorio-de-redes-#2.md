@@ -367,6 +367,9 @@ VLAN 99: native
 
 Este elemento se encuentra en la parte superior del Paso 3 del procedimiento.
 
+### Flujo Bidireccional de Datos
+[Ver video](../Screen-Recording)
+
 ## Contenido de la Wiki
 - [**Configuración de la Red**](./Configuracion)
 - [**Tipos y Topologías de Red**](./Tipos_Topologias)
