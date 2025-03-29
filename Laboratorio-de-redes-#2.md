@@ -168,6 +168,8 @@ En cuanto a las rutas, el comando `show ip route` muestra las conexiones de red 
 
 ### Configuración WEB_Server
 
+La imagen muestra la configuración de un servidor web (`WEB_Server`) en Cisco Packet Tracer, donde se administran los servicios HTTP y HTTPS. En este caso, el servicio **HTTP** está habilitado (`On`), lo que permite que el servidor responda a solicitudes web a través del protocolo HTTP. Por otro lado, el servicio **HTTPS** está deshabilitado (`Off`), lo que significa que no se está utilizando cifrado para las conexiones. Además, se presenta un **gestor de archivos**, donde se alojan varios archivos HTML, como `copyrights.html`, `helloworld.html`, `image.html`, `index.html`, y `scg.net.html`, junto con un archivo de imagen llamado `cscoptlogo177x111.jpg`.
+
 ![image](https://github.com/user-attachments/assets/43debb5e-f7c5-4a9c-8929-e4dfa32b360e)
 
 ### Configuración Router ISP_BOG
