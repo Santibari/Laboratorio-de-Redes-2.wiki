@@ -445,7 +445,7 @@ La implementación de esta red demostró la importancia de:
 
 Además, permitió comprender la relevancia de herramientas de diagnóstico para la verificación y solución de problemas en redes de datos. 🚀
 
-### Referenicas
+### Referencias
 1. **Configuración básica de VLANs y enrutamiento InterVLAN**  
    O. Jh8, "Basic Configuration of VLANS, Switchports and InterVLAN Routing," YouTube, 28-Jun-2023.  
    [Online]. Available: [https://youtu.be/ojh8_BDcXyI?si=91BXj0wXZ1b-kHNw](https://youtu.be/ojh8_BDcXyI?si=91BXj0wXZ1b-kHNw).  
