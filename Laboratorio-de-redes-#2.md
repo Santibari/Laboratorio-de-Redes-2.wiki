@@ -189,7 +189,7 @@ En cuanto a las rutas, el comando `show ip route` muestra las conexiones de red 
 
 # Respuestas a las preguntas formuladas en la Sección de Procedimiento
 
-## **Pregunta Punto 4**
+## **Pregunta Punto 4 y 5**
 
 ¿Se requiere asignación dinámica y/o estática? ¿Dónde?  
 ¿Traducción de direcciones de forma dinámica y/o estática y/o por puertos?  
@@ -222,42 +222,17 @@ Para permitir el acceso desde Internet a servidores internos, redireccionando al
 - **Asignación Dinámica** `DHCP`  
 - **NAT estático:** `R_Servers`  
 
-## **Pregunta Punto 5**
-Verifique que se haya asignado correctamente las direcciones IP a cada uno de las 
-interfaces de red de nodos terminales e intermedios. ¿Qué comando TCP/IP debe utilizar? Capture la 
-verificación realizada.
+### Pruebas de Conexión DHCP para nodos terminales:
 
-**Nodos Terminales**
-Comando TCP/IP: `ipconfig`
-- Tablet PC0
-- Laptop0
-- Smartphone0
-- Printer0
-- PC1
-- PC2
-- PC3
-- PC4
-- Printer1
-- DCHP_server
-- Web_Server
-- DNS Server
-- Web_Server
-- DNS Server
+Se Probo la conexión DHCP para el PC1 dando como resultados que su conexión fue exitosa 
+![image](https://github.com/user-attachments/assets/450dbe4f-0fe1-459f-9951-c20eba15a60f)
+
 
 **Nodos Intermedios**
 Comando TCP/IP: `show ip interface brief`
-- WLC1
-- SW2_Intranet
-- SW3_Intranet
-- SW1_Intranet
-- LAP1
+
 - R_SOHO
 ![image](https://github.com/user-attachments/assets/b102c591-7677-43bd-92db-dbb43febcb60)
-- ISP_BOG
-- ISP_NET
-- ISP_TX
-- R_Servers
-- SW_DMZ
 
 ## **Pregunta Punto 7**
 Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
