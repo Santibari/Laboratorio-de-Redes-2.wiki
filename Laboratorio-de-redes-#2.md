@@ -142,9 +142,6 @@ Los **switches** conectan los dispositivos terminales entre sí y permiten la co
 ### Conectividad y Acceso a Servicios
 Los usuarios dentro de la red SOHO pueden acceder a servicios web a través de los servidores dedicados, y la red está configurada para garantizar un acceso adecuado a recursos tanto internos (como impresoras y PCs) como externos (Internet y servicios de proveedores).
 
-## Resumen de la Topología
-En términos generales, la topología está diseñada para ofrecer una estructura organizada y eficiente que permite la correcta distribución del tráfico entre diferentes dispositivos y servicios en una red pequeña. La segmentación en VLANs mejora la seguridad y el rendimiento de la red, mientras que la conexión a servidores especializados asegura que los dispositivos de la red puedan acceder a los servicios esenciales sin comprometer el rendimiento.
-
 ![image](https://github.com/user-attachments/assets/39de2b7f-8cf0-4136-9ad9-6bee72306872)
 
 
