@@ -107,7 +107,7 @@ La asignación de puertos en los switches según las VLANs es la siguiente:
 
 ### Vista de Racks:
 
-En esta parte se puede ver l imagen de los racks de equipos donde se encuentran los dispositivos de red, como los switches y routers. Se puede observar que en cada rack hay varios equipos colocados de manera ordenada, lo cual es típico en un entorno de red donde se agrupan los dispositivos de forma que sea fácil mantenerlos y gestionarlos.
+En esta parte se puede ver la imagen de los racks de equipos donde se encuentran los dispositivos de red, como los switches y routers. Se puede observar que en cada rack hay varios equipos colocados de manera ordenada, lo cual es típico en un entorno de red donde se agrupan los dispositivos de forma que sea fácil mantenerlos y gestionarlos.
 
 ![image](https://github.com/user-attachments/assets/5f124c6f-4a68-46f9-9ad6-492ed0ce9455)
 
