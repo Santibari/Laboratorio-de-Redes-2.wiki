@@ -432,10 +432,3 @@ Este elemento se encuentra en la parte superior del Paso 3 del procedimiento.
    [Online]. Available: [https://itexamanswers.net/ccna-2-v7-0-curriculum-module-4-inter-vlan-routing.html#google_vignette](https://itexamanswers.net/ccna-2-v7-0-curriculum-module-4-inter-vlan-routing.html#google_vignette).  
    [Accessed: 28-Mar-2025].  
 
-## Contenido de la Wiki
-- [**Configuración de la Red**](./Configuracion)
-- [**Tipos y Topologías de Red**](./Tipos_Topologias)
-- [**Arquitecturas y Servicios**](./Arquitecturas_Servicios)
-- [**Protocolos y Modelos**](./Protocolos_Modelos)
-- [**Pruebas y Resultados**](./Pruebas_Resultados)
-- [**Referencias**](./Referencias)
