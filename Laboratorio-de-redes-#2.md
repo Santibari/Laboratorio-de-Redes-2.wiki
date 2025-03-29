@@ -93,6 +93,9 @@ La siguiente tabla muestra la asignación de direcciones IP que le dimos con bas
 | Server Web               | 65       | 185.190.95.2         | 255.255.255.0         | 172.17.3.254          |
 | Server DNS               | 99       | 185.190.95.3         | 255.255.255.0         | 172.17.3.254          |
 
+**Referencia Guia:**
+Direccionamiento IPv4 y subneteo
+YUIhLfNOEO2vEp6k, "Direccionamiento IPv4 y Subredes (Explicado)," YouTube, 22-Sep-2020. [Online]. Available: https://youtu.be/SHbBso63X38?si=YUIhLfNOEO2vEp6k. [Accessed: 28-Mar-2025].
 
 ### 5. Configuración de VLANs y Puertos
 
@@ -114,6 +117,10 @@ En esta parte se puede ver la imagen de los racks de equipos donde se encuentran
 ### Vista sala de redes:
 
 En la parte inferior de la imagen, se muestra la topología de la sala de redes, que es donde están ubicados los dispositivos finales como PCs y otros equipos.
+
+**Referencia Guia:**
+Diseño físico de cableado estructurado en Packet Tracer
+BUGhZktDp0lkl1iG, "Como hacer un Diseño Físico de un cableado estructurado de Red en Packet Tracer," YouTube, 30-Nov-2021. [Online]. Available: https://youtu.be/2E57EgdAGDs?si=BUGhZktDp0lkl1iG. [Accessed: 28-Mar-2025].
 
 ![image](https://github.com/user-attachments/assets/6b4cd1c0-b625-4b2b-a2d4-f689dddfbe2f)
 
@@ -205,6 +212,11 @@ En el router **R_Servers**, se configuran las interfaces **Serial0/3/0** y **Ser
 ¿Traducción de direcciones de forma dinámica y/o estática y/o por puertos?  
 ¿En qué terminales se deben configurar los servicios requeridos?  
 
+
+**Referencia Guia:**  
+Creación y configuración de una red LAN en Packet Tracer
+oUwIxHyQhBX0jX8, "CREAR una RED LAN en Packet Tracer | Configurar RED LAN," YouTube, 15-May-2022. [Online]. Available: https://youtu.be/X0vnbC-Nlgo?si=oUwIxHyQhBX0jX8. [Accessed: 28-Mar-2025].
+
 ### Asignación dinámica (DHCP):
 
 **Dispositivos finales de la red SOHO:**  
@@ -260,6 +272,10 @@ Comando TCP/IP: `show vlan`
 
 ![image](https://github.com/user-attachments/assets/79cf337e-2057-42e8-a311-ce61c28b3334)
 
+**Referencia Guia:**
+Configuración básica de VLANs y enrutamiento InterVLAN
+O. Jh8, "Basic Configuration of VLANS, Switchports and InterVLAN Routing," YouTube, 28-Jun-2023. [Online]. Available: https://youtu.be/ojh8_BDcXyI?si=91BXj0wXZ1b-kHNw. [Accessed: 28-Mar-2025].
+
 ## **Pregunta Punto 8**
 Verifique que haya conectividad entre las PCs y dispositivos móviles pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs y dispositivos móviles tienen conectividad con su puerta de enlace? ¿Por qué? ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué? Capture la verificación realizada
 
@@ -306,6 +322,10 @@ Comando TCP/IP: `ip ospf`
 
 ## **Pregunta Punto 13**
 Prueba de trancito de Servidores DNS y WEB, en nuestro cado el dominio creado fue sagacr.net llevando a una pagina web de Redes.
+
+**Referencia Guia:**
+Configuración de servidores DNS y Web en Packet Tracer
+LdIWrps3tNqeUZCO, "Configurar SERVIDOR DNS Y WEB EN PACKET TRACER | Configurar servidor dns y http packet tracer," YouTube, 10-Oct-2022. [Online]. Available: https://youtu.be/GKQszQ4ZGwY?si=LdIWrps3tNqeUZCO. [Accessed: 28-Mar-2025].
 
 ![image](https://github.com/user-attachments/assets/511757de-cbae-4365-9258-1e28620a001d)
 
@@ -371,6 +391,46 @@ Este elemento se encuentra en la parte superior del Paso 3 del procedimiento.
 [Demostración](video_flujo.gif)
 ![Demonstración](https://[github.com/Santibari/Laboratorio-de-Redes-2/main/video_flujo.gif](https://github.com/Santibari/Laboratorio-de-Redes-2/blob/main/video_flujo.gif))
 
+### Referenicas
+1. **Configuración básica de VLANs y enrutamiento InterVLAN**  
+   O. Jh8, "Basic Configuration of VLANS, Switchports and InterVLAN Routing," YouTube, 28-Jun-2023.  
+   [Online]. Available: [https://youtu.be/ojh8_BDcXyI?si=91BXj0wXZ1b-kHNw](https://youtu.be/ojh8_BDcXyI?si=91BXj0wXZ1b-kHNw).  
+   [Accessed: 28-Mar-2025].  
+
+2. **Creación y configuración de una red LAN en Packet Tracer**  
+   oUwIxHyQhBX0jX8, "CREAR una RED LAN en Packet Tracer | Configurar RED LAN," YouTube, 15-May-2022.  
+   [Online]. Available: [https://youtu.be/X0vnbC-Nlgo?si=oUwIxHyQhBX0jX8](https://youtu.be/X0vnbC-Nlgo?si=oUwIxHyQhBX0jX8).  
+   [Accessed: 28-Mar-2025].  
+
+3. **Configuración de servidores DNS y Web en Packet Tracer**  
+   LdIWrps3tNqeUZCO, "Configurar SERVIDOR DNS Y WEB EN PACKET TRACER | Configurar servidor dns y http packet tracer," YouTube, 10-Oct-2022.  
+   [Online]. Available: [https://youtu.be/GKQszQ4ZGwY?si=LdIWrps3tNqeUZCO](https://youtu.be/GKQszQ4ZGwY?si=LdIWrps3tNqeUZCO).  
+   [Accessed: 28-Mar-2025].  
+
+4. **Creación de VLANs y enlaces troncales con 3 switches y 1 router**  
+   KsUiUcPqHPjSuWe-, "3 SWITCH Y 1 ROUTER CREACIÓN DE 3 VLAN - TRONCAL," YouTube, 12-Jul-2021.  
+   [Online]. Available: [https://youtu.be/9NXdnr_n0Qc?si=KsUiUcPqHPjSuWe-](https://youtu.be/9NXdnr_n0Qc?si=KsUiUcPqHPjSuWe-).  
+   [Accessed: 28-Mar-2025].  
+
+5. **Direccionamiento IPv4 y subneteo**  
+   YUIhLfNOEO2vEp6k, "Direccionamiento IPv4 y Subredes (Explicado)," YouTube, 22-Sep-2020.  
+   [Online]. Available: [https://youtu.be/SHbBso63X38?si=YUIhLfNOEO2vEp6k](https://youtu.be/SHbBso63X38?si=YUIhLfNOEO2vEp6k).  
+   [Accessed: 28-Mar-2025].  
+
+6. **Diseño físico de cableado estructurado en Packet Tracer**  
+   BUGhZktDp0lkl1iG, "Como hacer un Diseño Físico de un cableado estructurado de Red en Packet Tracer," YouTube, 30-Nov-2021.  
+   [Online]. Available: [https://youtu.be/2E57EgdAGDs?si=BUGhZktDp0lkl1iG](https://youtu.be/2E57EgdAGDs?si=BUGhZktDp0lkl1iG).  
+   [Accessed: 28-Mar-2025].  
+
+7. **Uso de cables seriales en Packet Tracer**  
+   6Bl5wNPoKZgbXccw, "Cables Seriales Packet Tracer," YouTube, 18-Aug-2019.  
+   [Online]. Available: [https://youtu.be/M7_tCEAhsHc?si=6Bl5wNPoKZgbXccw](https://youtu.be/M7_tCEAhsHc?si=6Bl5wNPoKZgbXccw).  
+   [Accessed: 28-Mar-2025].  
+
+8. **Configuración de enrutamiento InterVLAN en Cisco**  
+   "Inter VLAN Routing," CCNA v7 Curriculum, ITExamAnswers.net.  
+   [Online]. Available: [https://itexamanswers.net/ccna-2-v7-0-curriculum-module-4-inter-vlan-routing.html#google_vignette](https://itexamanswers.net/ccna-2-v7-0-curriculum-module-4-inter-vlan-routing.html#google_vignette).  
+   [Accessed: 28-Mar-2025].  
 
 ## Contenido de la Wiki
 - [**Configuración de la Red**](./Configuracion)
