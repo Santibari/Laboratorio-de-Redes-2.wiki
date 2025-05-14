@@ -500,4 +500,4 @@ En la parte de Code podrás encontrar el laboratorio de redes al igual que los a
 
 https://unisabanaedu-my.sharepoint.com/:v:/r/personal/santiagobari_unisabana_edu_co/Documents/Recordings/Call%20with%20Cristian%20and%201%20other-20250328_222944-Meeting%20Recording.mp4?csf=1&web=1&e=x6Ie3p&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 
-![image](https://github.com/user-attachments/assets/3a181da6-dcc8-4d29-b1b1-c6f91af22c43)
+![image](https://github.com/user-attachments/assets/48e7e249-abe3-4136-9d8f-8ab5d05f382b)
