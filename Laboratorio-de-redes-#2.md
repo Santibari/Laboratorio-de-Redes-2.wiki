@@ -499,4 +499,5 @@ Además, permitió comprender la relevancia de herramientas de diagnóstico para
 En la parte de Code podrás encontrar el laboratorio de redes al igual que los archivos .txt y las actas de reunión. y en el siguiente link se encuentra el video explicativo de este laboratorio. 
 
 https://unisabanaedu-my.sharepoint.com/:v:/r/personal/santiagobari_unisabana_edu_co/Documents/Recordings/Call%20with%20Cristian%20and%201%20other-20250328_222944-Meeting%20Recording.mp4?csf=1&web=1&e=x6Ie3p&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
-![image](https://github.com/user-attachments/assets/c12ace44-a7ff-4e90-8fbd-96839226bdc1)
+
+![image](https://github.com/user-attachments/assets/ab2e20c9-1297-4eea-b21a-a5371d98323e)
